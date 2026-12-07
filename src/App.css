@@ -1,0 +1,244 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.pagina {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #000;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #ff4fc3;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #ddd;
+}
+
+main {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.busca {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.busca input {
+  width: 320px;
+  padding: 12px;
+  background: #181818;
+  color: white;
+  border: 1px solid #a63bd1;
+  border-radius: 7px;
+}
+
+.busca input::placeholder {
+  color: #aaa;
+}
+
+.busca button,
+.item-favorito button {
+  padding: 12px 20px;
+  background: #ff4fc3;
+  color: #000;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.cartao {
+  max-width: 550px;
+  width: 100%;
+  margin: 0 auto 30px;
+  padding: 22px;
+  background: #171717;
+  border: 1px solid #8b35c9;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cartao h2 {
+  color: #ff4fc3;
+  text-transform: capitalize;
+}
+
+.numero {
+  color: #bbb;
+  margin: 8px;
+}
+
+.imagem-pokemon {
+  display: block;
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+.tipos {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px;
+}
+
+.tipos span {
+  padding: 7px 15px;
+  background: #7226a8;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.informacoes {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 18px;
+}
+
+.cartao h3 {
+  color: #ff4fc3;
+  margin: 18px 0 12px;
+}
+
+.atributos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.atributo {
+  padding: 12px 5px;
+  background: #252525;
+  border-bottom: 2px solid #ff4fc3;
+  border-radius: 7px;
+  color: white;
+}
+
+.atributo span {
+  display: block;
+  color: #ddd;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.atributo strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 20px;
+}
+
+.botao-favoritar {
+  margin-top: 20px;
+  padding: 11px 20px;
+  background: #8b35c9;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.botao-favoritar:disabled {
+  background: #555;
+}
+
+.mensagem,
+.erro {
+  text-align: center;
+  margin: 20px;
+}
+
+.mensagem {
+  color: #ff4fc3;
+}
+
+.erro {
+  color: #ff6666;
+}
+
+.favoritos {
+  text-align: center;
+  margin: 30px auto;
+}
+
+.favoritos h2 {
+  color: #ff4fc3;
+  margin-bottom: 18px;
+}
+
+.lista-favoritos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.item-favorito {
+  width: 130px;
+  padding: 12px;
+  background: #171717;
+  border: 1px solid #7226a8;
+  border-radius: 9px;
+}
+
+.item-favorito img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.item-favorito p {
+  color: white;
+  margin: 8px;
+  text-transform: capitalize;
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px;
+  color: #aaa;
+}
+
+@media (max-width: 500px) {
+  .busca {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .busca input,
+  .busca button {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .atributos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .informacoes {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
